@@ -1,0 +1,2265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K. Chandra Sreeja | AI & IT Specialist Portfolio</title>
+  
+  <!-- ================================================================= -->
+  <!-- EXTERNAL DEPENDENCIES (FONTS, ICONS)                              -->
+  <!-- ================================================================= -->
+  <!-- Modern aesthetic typography from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <!-- Lucide Icons Vector Assets CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- ================================================================= -->
+  <!-- GLOBAL CORE STYLESHEET (STRICT STYLES RULES)                     -->
+  <!-- ================================================================= -->
+  <style>
+    /* CSS CSS Reset & Variables Initialization */
+    :root {
+      --bg-dark-obsidian: #080810;
+      --bg-dark-surface: #10101d;
+      --bg-dark-card: rgba(20, 20, 35, 0.75);
+      --bg-dark-accent: rgba(14, 14, 26, 0.9);
+      
+      --glow-cyan: 0 0 15px rgba(0, 240, 255, 0.4);
+      --glow-purple: 0 0 15px rgba(189, 0, 255, 0.4);
+      --glow-emerald: 0 0 15px rgba(57, 255, 20, 0.4);
+      
+      --color-cyber-blue: #00f0ff;
+      --color-cyber-purple: #bd00ff;
+      --color-cyber-emerald: #10b981;
+      --color-cyber-neon-green: #39ff14;
+      
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --text-dark: #6b7280;
+      
+      --font-display: 'Space Grotesk', sans-serif;
+      --font-sans: 'Inter', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      
+      --border-cyber: 1px solid rgba(0, 240, 255, 0.15);
+      --border-glowing: 1px solid rgba(0, 240, 255, 0.35);
+      
+      --transition-standard: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      --transition-smooth: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    /* Scrollbar Aesthetics */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: var(--bg-dark-obsidian);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(0, 240, 255, 0.2);
+      border-radius: 4px;
+      border: 2px solid var(--bg-dark-obsidian);
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--color-cyber-blue);
+      box-shadow: var(--glow-cyan);
+    }
+
+    body {
+      background-color: var(--bg-dark-obsidian);
+      background-image: 
+        radial-gradient(circle at 10% 20%, rgba(189, 0, 255, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(0, 240, 255, 0.08) 0%, transparent 40%),
+        linear-gradient(rgba(13, 13, 24, 0.45) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(13, 13, 24, 0.45) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+      color: var(--text-main);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Headings Layout & Presentation */
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: var(--transition-standard);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Unified Neon Brackets & Borders */
+    .cyber-panel {
+      background: var(--bg-dark-card);
+      border: var(--border-cyber);
+      border-radius: 12px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      padding: 24px;
+      position: relative;
+      overflow: hidden;
+      transition: var(--transition-smooth);
+    }
+
+    .cyber-panel:hover {
+      border-color: rgba(0, 240, 255, 0.4);
+      box-shadow: 0 8px 32px rgba(0, 240, 255, 0.05);
+    }
+
+    /* Glowing borders for special sections */
+    .glowing-panel-cyan {
+      border: 1px solid rgba(0, 240, 255, 0.25);
+    }
+    .glowing-panel-cyan:hover {
+      border-color: var(--color-cyber-blue);
+      box-shadow: var(--glow-cyan);
+    }
+
+    .glowing-panel-purple {
+      border: 1px solid rgba(189, 0, 255, 0.25);
+    }
+    .glowing-panel-purple:hover {
+      border-color: var(--color-cyber-purple);
+      box-shadow: var(--glow-purple);
+    }
+
+    .glowing-panel-emerald {
+      border: 1px solid rgba(57, 255, 20, 0.25);
+    }
+    .glowing-panel-emerald:hover {
+      border-color: var(--color-cyber-neon-green);
+      box-shadow: var(--glow-emerald);
+    }
+
+    /* Cyberpunk technical accents */
+    .corner-tech::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 8px;
+      height: 8px;
+      border-top: 2px solid var(--color-cyber-blue);
+      border-left: 2px solid var(--color-cyber-blue);
+    }
+
+    .corner-tech::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      width: 8px;
+      height: 8px;
+      border-bottom: 2px solid var(--color-cyber-purple);
+      border-right: 2px solid var(--color-cyber-purple);
+    }
+
+    /* Sticky Top Header styles */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 70px;
+      z-index: 1000;
+      transition: var(--transition-standard);
+      display: flex;
+      align-items: center;
+      border-bottom: 1px solid transparent;
+    }
+
+    header.scrolled {
+      background: rgba(8, 8, 16, 0.85);
+      border-bottom: 1px solid rgba(0, 240, 255, 0.1);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+    }
+
+    .logo-area {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.25rem;
+      letter-spacing: 0.1em;
+      color: var(--color-cyber-blue);
+      text-shadow: var(--glow-cyan);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .logo-bracket {
+      color: var(--color-cyber-purple);
+      text-shadow: var(--glow-purple);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .nav-link {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      position: relative;
+      padding: 6px 0;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--color-cyber-blue);
+      transition: var(--transition-standard);
+      box-shadow: var(--glow-cyan);
+    }
+
+    .nav-link:hover, .nav-link.active {
+      color: var(--color-cyber-blue);
+      text-shadow: var(--glow-cyan);
+    }
+
+    .nav-link:hover::after, .nav-link.active::after {
+      width: 100%;
+    }
+
+    .system-status {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--color-cyber-emerald);
+      border: 1px solid rgba(16, 185, 129, 0.2);
+      background: rgba(16, 185, 129, 0.05);
+      padding: 4px 10px;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .status-pulse {
+      width: 6px;
+      height: 6px;
+      background: var(--color-cyber-neon-green);
+      border-radius: 50%;
+      animation: pulse 1.5s infinite;
+      box-shadow: var(--glow-emerald);
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); opacity: 0.5; }
+      50% { transform: scale(1.4); opacity: 1; }
+      100% { transform: scale(1); opacity: 0.5; }
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--text-main);
+      cursor: pointer;
+    }
+
+    /* Section Global Headers */
+    .section-head {
+      margin-bottom: 48px;
+      position: relative;
+    }
+
+    .tech-category-tag {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--color-cyber-purple);
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-size: 2.25rem;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .section-title span {
+      background: linear-gradient(90deg, var(--color-cyber-blue), var(--color-cyber-purple));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .section-title::after {
+      content: '';
+      flex-grow: 1;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(0, 240, 255, 0.15), transparent);
+      margin-left: 24px;
+    }
+
+    /* Hero Layout Section */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: 100px;
+      padding-bottom: 60px;
+      overflow: hidden;
+    }
+
+    #hero-canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .hero-wrapper {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .welcome-badge {
+      align-self: flex-start;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--color-cyber-blue);
+      background: rgba(0, 240, 255, 0.05);
+      border: 1px solid rgba(0, 240, 255, 0.2);
+      padding: 6px 12px;
+      border-radius: 4px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      letter-spacing: 0.05em;
+    }
+
+    .welcome-badge span {
+      width: 8px;
+      height: 8px;
+      background: var(--color-cyber-blue);
+      border-radius: 50%;
+      box-shadow: var(--glow-cyan);
+    }
+
+    .hero-name {
+      font-size: 4rem;
+      line-height: 1.1;
+      color: var(--text-main);
+    }
+
+    .glow-text-cyan {
+      text-shadow: 0 0 20px rgba(0, 240, 255, 0.25);
+    }
+
+    .hero-title-typewriter {
+      font-family: var(--font-mono);
+      font-size: 1.5rem;
+      color: var(--color-cyber-purple);
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .cursor {
+      display: inline-block;
+      width: 8px;
+      height: 20px;
+      background: var(--color-cyber-purple);
+      animation: blink 0.8s infinite;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 0; }
+      50% { opacity: 1; }
+    }
+
+    .hero-bio {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      max-width: 600px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 16px;
+      margin-top: 12px;
+    }
+
+    .btn {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 12px 28px;
+      border-radius: 6px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      transition: var(--transition-standard);
+    }
+
+    .btn-primary {
+      background: linear-gradient(90deg, var(--color-cyber-blue), #00b0ff);
+      color: var(--bg-dark-obsidian);
+      font-weight: 700;
+      box-shadow: var(--glow-cyan);
+      border: none;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 25px rgba(0, 240, 255, 0.6);
+    }
+
+    .btn-secondary {
+      background: rgba(189, 0, 255, 0.05);
+      border: 1px solid rgba(189, 0, 255, 0.3);
+      color: var(--text-main);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(189, 0, 255, 0.15);
+      border-color: var(--color-cyber-purple);
+      transform: translateY(-2px);
+      box-shadow: var(--glow-purple);
+    }
+
+    .social-dock {
+      display: flex;
+      gap: 16px;
+      margin-top: 16px;
+      align-items: center;
+    }
+
+    .social-dock span {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-dark);
+    }
+
+    .social-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(22, 22, 38, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-muted);
+      transition: var(--transition-standard);
+    }
+
+    .social-icon:hover {
+      color: var(--color-cyber-blue);
+      border-color: var(--color-cyber-blue);
+      box-shadow: var(--glow-cyan);
+      transform: scale(1.1);
+    }
+
+    /* Cyber Portrait Hex Frame */
+    .portrait-area {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .cyber-frame-wrapper {
+      position: relative;
+      width: 320px;
+      height: 320px;
+    }
+
+    .cyber-frame-svg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 2;
+      pointer-events: none;
+      animation: spin-slow 20s linear infinite;
+    }
+
+    @keyframes spin-slow {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .cyber-inner-layer {
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      right: 15px;
+      bottom: 15px;
+      border: 1px dashed rgba(189, 0, 255, 0.4);
+      border-radius: 50%;
+      animation: spin-reverse 15s linear infinite;
+    }
+
+    @keyframes spin-reverse {
+      0% { transform: rotate(360deg); }
+      100% { transform: rotate(0deg); }
+    }
+
+    .portrait-image-holder {
+      position: absolute;
+      top: 25px;
+      left: 25px;
+      right: 25px;
+      bottom: 25px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2px solid var(--color-cyber-blue);
+      box-shadow: var(--glow-cyan);
+    }
+
+    .portrait-image-holder img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(40%) contrast(110%);
+      transition: var(--transition-smooth);
+    }
+
+    .portrait-image-holder:hover img {
+      filter: grayscale(0%) contrast(100%);
+      transform: scale(1.05);
+    }
+
+    /* Tech HUD widgets on image */
+    .hud-scanner {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, transparent, var(--color-cyber-blue), transparent);
+      animation: scan 3s linear infinite;
+      box-shadow: var(--glow-cyan);
+    }
+
+    @keyframes scan {
+      0% { top: 0%; opacity: 0; }
+      10% { opacity: 1; }
+      90% { opacity: 1; }
+      100% { top: 100%; opacity: 0; }
+    }
+
+    /* Skills Matrix */
+    #skills {
+      padding: 100px 0;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .skill-category-card {
+      background: var(--bg-dark-card);
+      border: var(--border-cyber);
+      border-radius: 12px;
+      padding: 24px;
+      position: relative;
+    }
+
+    .skill-category-title {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      padding-bottom: 12px;
+    }
+
+    .skill-category-title i {
+      color: var(--color-cyber-blue);
+    }
+
+    .skill-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .skill-item {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .skill-info {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.85rem;
+    }
+
+    .skill-name {
+      font-family: var(--font-sans);
+      font-weight: 500;
+      color: var(--text-main);
+    }
+
+    .skill-percentage {
+      font-family: var(--font-mono);
+      color: var(--color-cyber-purple);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 4px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 2px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .progress-fill {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      background: linear-gradient(90deg, var(--color-cyber-blue), var(--color-cyber-purple));
+      border-radius: 2px;
+      width: 0; /* Dynamic loading via JS */
+      transition: width 1.5s ease-out;
+    }
+
+    /* Projects Showcase CSS */
+    #projects {
+      padding: 100px 0;
+    }
+
+    .filter-controls {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      background: rgba(22, 22, 38, 0.6);
+      border: var(--border-cyber);
+      color: var(--text-muted);
+      padding: 8px 16px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: var(--transition-standard);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .filter-btn:hover, .filter-btn.active {
+      background: rgba(0, 240, 255, 0.08);
+      border-color: var(--color-cyber-blue);
+      color: var(--color-cyber-blue);
+      box-shadow: var(--glow-cyan);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+    }
+
+    .project-card {
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      background: var(--bg-dark-card);
+      border: var(--border-cyber);
+      border-radius: 12px;
+      overflow: hidden;
+      height: 100%;
+      transition: var(--transition-smooth);
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(189, 0, 255, 0.4);
+      box-shadow: 0 12px 30px rgba(189, 0, 255, 0.1);
+    }
+
+    .project-image-wrapper {
+      position: relative;
+      aspect-ratio: 16/10;
+      background: #151522;
+      overflow: hidden;
+    }
+
+    .project-image-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: var(--transition-smooth);
+    }
+
+    .project-card:hover .project-image-wrapper img {
+      transform: scale(1.05);
+    }
+
+    .project-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(8, 8, 16, 0.85);
+      border: 1px solid rgba(0, 240, 255, 0.3);
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-family: var(--font-mono);
+      font-size: 0.70rem;
+      color: var(--color-cyber-blue);
+      z-index: 5;
+    }
+
+    .project-details {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      gap: 12px;
+    }
+
+    .project-tags {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .project-tag {
+      font-family: var(--font-mono);
+      font-size: 0.70rem;
+      background: rgba(189, 0, 255, 0.08);
+      color: var(--color-cyber-purple);
+      border: 1px solid rgba(189, 0, 255, 0.2);
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+    .project-card-title {
+      font-size: 1.25rem;
+      color: var(--text-main);
+    }
+
+    .project-card-description {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+      flex-grow: 1;
+    }
+
+    .project-links {
+      display: flex;
+      justify-content: space-between;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      padding-top: 16px;
+      margin-top: 8px;
+    }
+
+    .project-link-btn {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .project-link-btn:hover {
+      color: var(--color-cyber-blue);
+      text-shadow: var(--glow-cyan);
+    }
+
+    /* Certifications Section */
+    #certifications {
+      padding: 100px 0;
+    }
+
+    .certs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+
+    .cert-card {
+      background: var(--bg-dark-card);
+      border: var(--border-cyber);
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      position: relative;
+    }
+
+    .cert-icon-frame {
+      width: 54px;
+      height: 54px;
+      border: 1px solid rgba(57, 255, 20, 0.3);
+      border-radius: 8px;
+      background: rgba(57, 255, 20, 0.04);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-cyber-neon-green);
+      flex-shrink: 0;
+      box-shadow: 0 0 10px rgba(57, 255, 20, 0.05);
+    }
+
+    .cert-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex-grow: 1;
+    }
+
+    .cert-title {
+      font-size: 1.05rem;
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    .cert-issuer {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--color-cyber-blue);
+    }
+
+    .cert-date {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-dark);
+    }
+
+    .cert-link {
+      color: var(--text-muted);
+      align-self: center;
+    }
+
+    .cert-link:hover {
+      color: var(--color-cyber-neon-green);
+      text-shadow: var(--glow-emerald);
+      transform: translateX(3px);
+    }
+
+    /* Tech Blog Grid Layout */
+    #blog {
+      padding: 100px 0;
+    }
+
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .blog-card {
+      background: var(--bg-dark-card);
+      border: var(--border-cyber);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: var(--transition-smooth);
+    }
+
+    .blog-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(0, 240, 255, 0.35);
+      box-shadow: 0 6px 20px rgba(0, 240, 255, 0.05);
+    }
+
+    .blog-details {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      height: 100%;
+    }
+
+    .blog-meta-data {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 0.70rem;
+      color: var(--text-dark);
+    }
+
+    .blog-title {
+      font-size: 1.15rem;
+      color: var(--text-main);
+      line-height: 1.4;
+    }
+
+    .blog-summary {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+      flex-grow: 1;
+    }
+
+    .blog-readmore {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--color-cyber-purple);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      align-self: flex-start;
+      margin-top: 8px;
+    }
+
+    .blog-card:hover .blog-readmore {
+      color: var(--color-cyber-blue);
+      text-shadow: var(--glow-cyan);
+    }
+
+    /* Contact Form & Information Terminal Grid */
+    #contact {
+      padding: 100px 0;
+    }
+
+    .contact-wrapper {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: 40px;
+    }
+
+    .contact-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .meta-box {
+      background: rgba(14, 14, 26, 0.7);
+      border: var(--border-cyber);
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .meta-box-title {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      color: var(--color-cyber-blue);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 20px;
+      border-bottom: 1px solid rgba(0, 240, 255, 0.15);
+      padding-bottom: 8px;
+    }
+
+    .contact-info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .contact-info-item {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .info-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      border: 1px solid rgba(189, 0, 255, 0.2);
+      background: rgba(189, 0, 255, 0.05);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-cyber-purple);
+      flex-shrink: 0;
+    }
+
+    .info-content {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .info-label {
+      font-size: 0.75rem;
+      color: var(--text-dark);
+      font-family: var(--font-mono);
+    }
+
+    .info-value {
+      font-size: 0.95rem;
+      color: var(--text-main);
+    }
+
+    .system-terminal-logs {
+      background: #04040a;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      border-radius: 8px;
+      padding: 16px;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--color-cyber-emerald);
+      max-height: 200px;
+      overflow-y: auto;
+      scrollbar-width: thin;
+    }
+
+    .terminal-line {
+      margin-bottom: 4px;
+      opacity: 0.85;
+    }
+
+    .terminal-line.cyan { color: var(--color-cyber-blue); }
+    .terminal-line.purple { color: var(--color-cyber-purple); }
+    .terminal-line.green { color: var(--color-cyber-neon-green); }
+
+    /* Contact form elements */
+    .contact-form-panel {
+      position: relative;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .form-group.full-width {
+      grid-column: span 2;
+    }
+
+    .form-group label {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      letter-spacing: 0.05em;
+    }
+
+    .form-input {
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      background: rgba(8, 8, 16, 0.8);
+      border: var(--border-cyber);
+      border-radius: 6px;
+      padding: 12px 16px;
+      color: var(--text-main);
+      outline: none;
+      transition: var(--transition-standard);
+    }
+
+    .form-input:focus {
+      border-color: var(--color-cyber-blue);
+      box-shadow: 0 0 10px rgba(0, 240, 255, 0.15);
+    }
+
+    textarea.form-input {
+      resize: none;
+      height: 160px;
+    }
+
+    .btn-submit {
+      width: 100%;
+      box-sizing: border-box;
+      justify-content: center;
+      margin-top: 10px;
+    }
+
+    /* Modal Styling for interactive form logs */
+    .terminal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(4, 4, 8, 0.9);
+      z-index: 5000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: var(--transition-smooth);
+    }
+
+    .terminal-overlay.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .terminal-overlay-box {
+      width: 90%;
+      max-width: 600px;
+      background: #030307;
+      border: 1px solid var(--color-cyber-blue);
+      box-shadow: var(--glow-cyan);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .terminal-hdr {
+      background: #0c0c16;
+      border-bottom: 1px solid rgba(0, 240, 255, 0.2);
+      padding: 12px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .terminal-hdr-title {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--color-cyber-blue);
+    }
+
+    .terminal-circles {
+      display: flex;
+      gap: 6px;
+    }
+
+    .term-circle {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+    .term-red { background: #ff5f56; }
+    .term-yellow { background: #ffbd2e; }
+    .term-green { background: #27c93f; }
+
+    .terminal-body {
+      padding: 24px;
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      color: var(--text-main);
+      min-height: 250px;
+      max-height: 400px;
+      overflow-y: auto;
+    }
+
+    .terminal-cli-line {
+      margin-bottom: 8px;
+    }
+
+    .terminal-body::-webkit-scrollbar {
+      width: 6px;
+    }
+    .terminal-body::-webkit-scrollbar-thumb {
+      background: rgba(0, 240, 255, 0.3);
+      border-radius: 3px;
+    }
+
+    .terminal-ok-btn {
+      background: var(--color-cyber-emerald);
+      border: none;
+      color: var(--bg-dark-obsidian);
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      padding: 6px 14px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: 700;
+      float: right;
+      margin-top: 12px;
+    }
+
+    /* Standard Footer elements */
+    footer {
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      background: #05050b;
+      padding: 48px 0;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--text-dark);
+    }
+
+    .footer-layout {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-tag {
+      color: var(--color-cyber-blue);
+    }
+
+    /* Media query breakpoints for responsive handling */
+    @media (max-width: 968px) {
+      .hero-wrapper {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+      }
+      
+      .welcome-badge {
+        align-self: center;
+      }
+
+      .hero-content {
+        align-items: center;
+      }
+
+      .hero-name {
+        font-size: 2.8rem;
+      }
+
+      .hero-buttons {
+        justify-content: center;
+      }
+
+      .portrait-area {
+        order: -1;
+      }
+
+      .contact-wrapper {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        position: fixed;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: rgba(8, 8, 16, 0.98);
+        border-bottom: 1px solid rgba(0, 240, 255, 0.15);
+        flex-direction: column;
+        padding: 32px 0;
+        gap: 24px;
+        z-index: 999;
+      }
+
+      .nav-links.mobile-active {
+        display: flex;
+      }
+
+      .mobile-menu-btn {
+        display: block;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .form-group.full-width {
+        grid-column: span 1;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-name {
+        font-size: 2.2rem;
+      }
+
+      .hero-title-typewriter {
+        font-size: 1.15rem;
+      }
+
+      .btn {
+        width: 100%;
+        justify-content: center;
+      }
+
+      .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .cyber-frame-wrapper {
+        width: 260px;
+        height: 260px;
+      }
+
+      .portrait-image-holder {
+        top: 20px;
+        left: 20px;
+        right: 20px;
+        bottom: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================================================================= -->
+  <!-- USER DOCUMENTATION & QUICK START METHOD INSTRUCTIONS             -->
+  <!-- ================================================================= -->
+  <!-- 
+    PORTFOLIO TEMPLATE EDITING MANUAL & SYSTEM INSTRUCTIONS:
+    1. Open this file inside any Text Editor or IDE (VS Code, Cursor, etc.).
+    2. Use `Ctrl+F` (Windows/Linux) or `Cmd+F` (Mac) to search for capital bracketed tags beginning with "INSERT".
+    3. Modify each parameter with your customized profile data, images, URLs, and skills parameters.
+    4. Each editable container is isolated below within clean visual code sections mapped with high visibility comments.
+    5. No advanced scripting is required, all styling and scripts are bound immediately within this self-contained package.
+    6. Double check that you preserve the exact tag closures (e.g., matching closing anchors, classes, or divs).
+  -->
+
+  <!-- ========================================================== -->
+  <!-- USER EDITABLE SECTION: GLOBAL SITE DATA VARIABLES         -->
+  <!-- ========================== START ========================= -->
+  <!-- Search Reference for Quick Customizing Global Configs -->
+  <!-- Website Title: "[INSERT_WEBSITE_TITLE]" (Line 6) -->
+  <!-- =========================== END ========================== -->
+
+  <!-- Header Navigation Component -->
+  <header id="site-header">
+    <div class="container nav-container">
+      
+      <!-- ========================================================== -->
+      <!-- USER EDITABLE SECTION: NAVIGATION & INITIALS               -->
+      <!-- ========================== START ========================= -->
+      <a href="#hero" class="logo-area" id="brand-logo">
+        <span class="logo-bracket">[</span>KCS07]<span class="logo-bracket">]</span>
+      </a>
+      <!-- =========================== END ========================== -->
+
+      <nav class="nav-links" id="navigation-menu-links">
+        <a href="#hero" class="nav-link active">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certifications" class="nav-link">Certificates</a>
+        <a href="#blog" class="nav-link">Blog</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="system-status">
+        <span class="status-pulse"></span>
+        <span>SYS_LOAD: PASS</span>
+      </div>
+
+      <button class="mobile-menu-btn" id="mobile-toggle" aria-label="Toggle navigation menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Landing Canvas & Frame -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="container hero-wrapper">
+      
+      <!-- ========================================================== -->
+      <!-- USER EDITABLE SECTION: HERO & BIOGRAPHY                    -->
+      <!-- ========================== START ========================= -->
+      <div class="hero-content">
+        <div class="welcome-badge">
+          <span></span>
+          <span>Internship</span>
+        </div>
+        
+        <h1 class="hero-name glow-text-cyan">
+          Konduru.Chandra Sreeja
+        </h1>
+
+        <div class="hero-title-typewriter">
+          <span>&gt;_ </span>
+          <span id="typewriter-placeholder"></span>
+          <span class="cursor"></span>
+        </div>
+
+        <p class="hero-bio">
+          BCA student passionate about web development, problem-solving, and creating user-friendly digital experiences.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="[INSERT_RESUME_DOWNLOAD_LINK]" class="btn btn-primary" id="cv-download">
+            <i data-lucide="file-text"></i>
+            <span>Download CV</span>
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <i data-lucide="terminal"></i>
+            <span>Initiate Contact</span>
+          </a>
+        </div>
+
+        <div class="social-dock">
+          <span>CONN_ESTABLISHED:</span>
+          <a href="[INSERT_GITHUB_PROFILE_URL]" class="social-icon" aria-label="Github link" target="_blank"><i data-lucide="github"></i></a>
+          <a href="[INSERT_LINKEDIN_PROFILE_URL]" class="social-icon" aria-label="Linkedin link" target="_blank"><i data-lucide="linkedin"></i></a>
+          <a href="[INSERT_TWITTER_OR_X_URL]" class="social-icon" aria-label="Twitter link" target="_blank"><i data-lucide="twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="portrait-area">
+        <div class="cyber-frame-wrapper">
+          <!-- Animated HUD Elements surrounding the circle -->
+          <svg class="cyber-frame-svg" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="46" fill="none" stroke="url(#cyan-purple-grad)" stroke-width="1.5" stroke-dasharray="12 6 22 8" />
+            <defs>
+              <linearGradient id="cyan-purple-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#00f0ff" />
+                <stop offset="100%" stop-color="#bd00ff" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="cyber-inner-layer"></div>
+          
+          <div class="portrait-image-holder">
+            <img src="[INSERT_PROFILE_IMAGE_URL]" alt="Professional Portrait Card">
+            <div class="hud-scanner"></div>
+          </div>
+        </div>
+      </div>
+      <!-- =========================== END ========================== -->
+
+    </div>
+  </section>
+
+  <!-- Skills Matrix dashboard layout -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-head">
+        <span class="tech-category-tag">SYSTEM_PROFILES</span>
+        <h2 class="section-title">Skills <span>Matrix</span></h2>
+      </div>
+
+      <!-- ========================================================== -->
+      <!-- USER EDITABLE SECTION: SKILLS MATRIX CATEGORIES             -->
+      <!-- ========================== START ========================= -->
+      <div class="skills-grid">
+        
+        <!-- Category 1: AI & ML -->
+        <div class="skill-category-card cyber-panel corner-tech glowing-panel-cyan">
+          <h3 class="skill-category-title">
+            <i data-lucide="brain-circuit"></i>
+            <span>AI &amp; Machine Learning</span>
+          </h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Communication skills</span>
+                <span class="skill-percentage">95%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" data-percent="[INSERT_AI_SKILL_1_PROFICIENCY_PERCENT]"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Web development</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" data-percent="[INSERT_AI_SKILL_2_PROFICIENCY_PERCENT]"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">hardworking ]</span>
+                <span class="skill-percentage">100%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" data-percent="[INSERT_AI_SKILL_3_PROFICIENCY_PERCENT]"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 2: Software / IT Infrastructure -->
+        <div class="skill-category-card cyber-panel corner-tech glowing-panel-purple">
+          <h3 class="skill-category-title">
+            <i data-lucide="server"></i>
+            <span>IT &amp; Core Systems</span>
+          </h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Database Management</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" data-percent="[INSERT_IT_SKILL_1_PROFICIENCY_PERCENT]"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Software Testing</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" data-percent="[INSERT_IT_SKILL_2_PROFICIENCY_PERCENT]"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Cloud Computing</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" data-percent="[INSERT_IT_SKILL_3_PROFICIENCY_PERCENT]"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 3: DevOps & Cloud -->
+        <div class="skill-category-card cyber-panel corner-tech glowing-panel-emerald">
+          <h3 class="skill-category-title">
+            <i data-lucide="git-branch"></i>
+            <span>DevOps &amp; Automation</span>
+          </h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Cloud Computing</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" data-percent="[INSERT_DEVOP_SKILL_1_PROFICIENCY_PERCENT]"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">DevOps Fundementals</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" data-percent="[INSERT_DEVOP_SKILL_2_PROFICIENCY_PERCENT]"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">AWS Cloud</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" data-percent="[INSERT_DEVOP_SKILL_3_PROFICIENCY_PERCENT]"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <!-- =========================== END ========================== -->
+
+    </div>
+  </section>
+
+  <!-- Projects dynamic filterable showcase -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-head">
+        <span class="tech-category-tag">REPOSITORY_LOGS</span>
+        <h2 class="section-title">Projects <span>Showcase</span></h2>
+      </div>
+
+      <!-- Filter categorization controls -->
+      <div class="filter-controls">
+        <button class="filter-btn active" data-filter="all">[ALL_SYSTEMS]</button>
+        <button class="filter-btn" data-filter="ai">[AI_CORE_MODELS]</button>
+        <button class="filter-btn" data-filter="infra">[IT_SOLUTIONS]</button>
+        <button class="filter-btn" data-filter="cloud">[CLOUD_APPLICATIONS]</button>
+      </div>
+
+      <!-- ========================================================== -->
+      <!-- USER EDITABLE SECTION: PROJECTS GRID DATA                  -->
+      <!-- ========================== START ========================= -->
+      <div class="projects-grid" id="portfolio-container">
+        
+        <!-- Project Card 1 -->
+        <div class="project-card filter-item" data-category="ai">
+          <div class="project-image-wrapper">
+            <div class="project-badge">DEPLOYED</div>
+            <img src="[INSERT_PROJECT_1_IMAGE_URL]" alt="Core AI Project Visual Asset">
+          </div>
+          <div class="project-details">
+            <div class="project-tags">
+              <span class="project-tag">[INSERT_PROJECT_1_TECH_TAG_1]</span>
+              <span class="project-tag">[INSERT_PROJECT_1_TECH_TAG_2]</span>
+            </div>
+            <h3 class="Adventure tourism">[INSERT_PROJECT_1_TITLE]</h3>
+            <p class="created with php">
+              [INSERT_PROJECT_1_SUMMARY_DESCRIPTION]
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/sreeja867/four-seasons-infinite-thrills.git" class="project-link-btn" target="_blank">
+                <i data-lucide="github"></i>
+                <span>Repository</span>
+              </a>
+              <a href="https://github.com/sreeja867/four-seasons-infinite-thrills.git" class="project-link-btn" target="_blank">
+                <i data-lucide="external-link"></i>
+                <span>Deep Link</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 2 -->
+        <div class="project-card filter-item" data-category="infra">
+          <div class="project-image-wrapper">
+            <div class="project-badge">ACTIVE_SYS</div>
+            <img src="[INSERT_PROJECT_2_IMAGE_URL]" alt="Enterprise IT Infrastructure Architecture Visual Asset">
+          </div>
+          <div class="project-details">
+            <div class="project-tags">
+              <span class="project-tag">[INSERT_PROJECT_2_TECH_TAG_1]</span>
+              <span class="project-tag">[INSERT_PROJECT_2_TECH_TAG_2]</span>
+            </div>
+            <h3 class="Shoppind portal">[INSERT_PROJECT_2_TITLE]</h3>
+            <p class="created by using Mysql">
+              [INSERT_PROJECT_2_SUMMARY_DESCRIPTION]
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/sreeja867/shopping-portal-app.git" class="project-link-btn" target="_blank">
+                <i data-lucide="github"></i>
+                <span>Repository</span>
+              </a>
+              <a href="https://github.com/sreeja867/shopping-portal-app.git class="project-link-btn" target="_blank">
+                <i data-lucide="external-link"></i>
+                <span>Deep Link</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <!-- =========================== END ========================== -->
+
+    </div>
+  </section>
+
+  <!-- Certifications and Accreditations Grid layout -->
+  <section id="certifications">
+    <div class="container">
+      <div class="section-head">
+        <span class="tech-category-tag">ACCREDITED_CREDENTIALS</span>
+        <h2 class="section-title">Certifications &amp; <span>Achievements</span></h2>
+      </div>
+
+      <!-- ========================================================== -->
+      <!-- USER EDITABLE SECTION: CERTIFICATIONS LIST GRID            -->
+      <!-- ========================== START ========================= -->
+      <div class="certs-grid">
+        
+        <!-- Cert Index 1 -->
+        <div class="cert-card cyber-panel">
+          <div class="cert-icon-frame">
+            <i data-lucide="award"></i>
+          </div>
+          <div class="cert-meta">
+            <h3 class="cert-title">[INSERT_CERT_1_NAME]</h3>
+            <span class="cert-issuer">[INSERT_CERT_1_ISSUING_ORGANIZATION]</span>
+            <span class="cert-date">[INSERT_CERT_1_ISSUE_DATE]</span>
+          </div>
+          <a href="[INSERT_CERT_1_VERIFICATION_LINK]" class="cert-link" aria-label="Verify certificate" target="_blank">
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+
+        <!-- Cert Index 2 -->
+        <div class="cert-card cyber-panel">
+          <div class="cert-icon-frame">
+            <i data-lucide="award"></i>
+          </div>
+          <div class="cert-meta">
+            <h3 class="cert-title">[INSERT_CERT_2_NAME]</h3>
+            <span class="cert-issuer">[INSERT_CERT_2_ISSUING_ORGANIZATION]</span>
+            <span class="cert-date">[INSERT_CERT_2_ISSUE_DATE]</span>
+          </div>
+          <a href="[INSERT_CERT_2_VERIFICATION_LINK]" class="cert-link" aria-label="Verify certificate" target="_blank">
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+
+        <!-- Cert Index 3 -->
+        <div class="cert-card cyber-panel">
+          <div class="cert-icon-frame">
+            <i data-lucide="award"></i>
+          </div>
+          <div class="cert-meta">
+            <h3 class="cert-title">[INSERT_CERT_3_NAME]</h3>
+            <span class="cert-issuer">[INSERT_CERT_3_ISSUING_ORGANIZATION]</span>
+            <span class="cert-date">[INSERT_CERT_3_ISSUE_DATE]</span>
+          </div>
+          <a href="[INSERT_CERT_3_VERIFICATION_LINK]" class="cert-link" aria-label="Verify certificate" target="_blank">
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+
+      </div>
+      <!-- =========================== END ========================== -->
+
+    </div>
+  </section>
+
+  <!-- Recent Tech Blog Layout entries -->
+  <section id="blog">
+    <div class="container">
+      <div class="section-head">
+        <span class="tech-category-tag">DATA_LOGS_AND_BLURBS</span>
+        <h2 class="section-title">Tech <span>Blog</span></h2>
+      </div>
+
+      <!-- ========================================================== -->
+      <!-- USER EDITABLE SECTION: RECENT TECH BLOG DATA               -->
+      <!-- ========================== START ========================= -->
+      <div class="blog-grid">
+        
+        <!-- Post 1 -->
+        <div class="blog-card">
+          <div class="blog-details">
+            <div class="blog-meta-data">
+              <span>[INSERT_BLOG_POST_1_CATEGORY]</span>
+              <span>[INSERT_BLOG_POST_1_DATE_AND_READ_TIME]</span>
+            </div>
+            <h3 class="blog-title">[INSERT_BLOG_POST_1_TITLE]</h3>
+            <p class="blog-summary">
+              [INSERT_BLOG_POST_1_SHORT_EXCERPT_EXPLANATION]
+            </p>
+            <a href="[INSERT_BLOG_POST_1_FULL_ARTICLE_LINK]" class="blog-readmore" target="_blank">
+              <span>ACCESS_LOGS</span>
+              <i data-lucide="chevron-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Post 2 -->
+        <div class="blog-card">
+          <div class="blog-details">
+            <div class="blog-meta-data">
+              <span>[INSERT_BLOG_POST_2_CATEGORY]</span>
+              <span>[INSERT_BLOG_POST_2_DATE_AND_READ_TIME]</span>
+            </div>
+            <h3 class="blog-title">[INSERT_BLOG_POST_2_TITLE]</h3>
+            <p class="blog-summary">
+              [INSERT_BLOG_POST_2_SHORT_EXCERPT_EXPLANATION]
+            </p>
+            <a href="[INSERT_BLOG_POST_2_FULL_ARTICLE_LINK]" class="blog-readmore" target="_blank">
+              <span>ACCESS_LOGS</span>
+              <i data-lucide="chevron-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Post 3 -->
+        <div class="blog-card">
+          <div class="blog-details">
+            <div class="blog-meta-data">
+              <span>[INSERT_BLOG_POST_3_CATEGORY]</span>
+              <span>[INSERT_BLOG_POST_3_DATE_AND_READ_TIME]</span>
+            </div>
+            <h3 class="blog-title">[INSERT_BLOG_POST_3_TITLE]</h3>
+            <p class="blog-summary">
+              [INSERT_BLOG_POST_3_SHORT_EXCERPT_EXPLANATION]
+            </p>
+            <a href="[INSERT_BLOG_POST_3_FULL_ARTICLE_LINK]" class="blog-readmore" target="_blank">
+              <span>ACCESS_LOGS</span>
+              <i data-lucide="chevron-right"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+      <!-- =========================== END ========================== -->
+
+    </div>
+  </section>
+
+  <!-- Interactive Contact Console Layout -->
+  <section id="contact">
+    <div class="container pb-16">
+      <div class="section-head">
+        <span class="tech-category-tag">DATALINK_TRANSCEIVER</span>
+        <h2 class="section-title">Contact <span>Console</span></h2>
+      </div>
+
+      <div class="contact-wrapper">
+        
+        <!-- Left: Static Tech Diagnostics Details -->
+        <div class="contact-meta">
+          <div class="meta-box glowing-panel-cyan corner-tech">
+            <h3 class="meta-box-title">System Coordinates</h3>
+            
+            <!-- ========================================================== -->
+            <!-- USER EDITABLE SECTION: METADATA & PHYSICAL COORDINATES     -->
+            <!-- ========================== START ========================= -->
+            <div class="contact-info-list">
+              <div class="contact-info-item">
+                <div class="info-icon">
+                  <i data-lucide="map-pin"></i>
+                </div>
+                <div class="info-content">
+                  <span class="info-label">LOCAL_REGION_NODES</span>
+                  <span class="info-value">[INSERT_YOUR_CURRENT_LOCATION]</span>
+                </div>
+              </div>
+
+              <div class="contact-info-item">
+                <div class="info-icon">
+                  <i data-lucide="clock"></i>
+                </div>
+                <div class="info-content">
+                  <span class="info-label">TIME_SYNC_DRIFT</span>
+                  <span class="info-value">[INSERT_YOUR_TIME_ZONE]</span>
+                </div>
+              </div>
+
+              <div class="contact-info-item">
+                <div class="info-icon">
+                  <i data-lucide="key"></i>
+                </div>
+                <div class="info-content">
+                  <span class="info-label">PGP_KEYS_HASH</span>
+                  <span class="info-value">[INSERT_YOUR_PGP_KEY_FINGERPRINT]</span>
+                </div>
+              </div>
+            </div>
+            <!-- =========================== END ========================== -->
+
+          </div>
+
+          <!-- Real-Time Interactive Terminal Outputs HUD -->
+          <div class="system-terminal-logs">
+            <div class="terminal-line cyan">[SYSTEM_LOG - 19.35.38] Awaiting connection telemetry...</div>
+            <div class="terminal-line purple">[SYSTEM_LOG] Transceiver channels online.</div>
+            <div class="terminal-line">[SYSTEM_LOG] Buffer status: 100% EMPTY. Ready to receive datastream packets.</div>
+          </div>
+        </div>
+
+        <!-- Right: Input Form Panel -->
+        <div class="cyber-panel corner-tech contact-form-panel">
+          
+          <!-- ========================================================== -->
+          <!-- USER EDITABLE SECTION: CONTACT ACTION URL                  -->
+          <!-- ========================== START ========================= -->
+          <form id="cyber-contact" action="[INSERT_CONTACT_EMAIL_OR_ENDPOINT]" method="POST">
+            <div class="contact-grid">
+              
+              <div class="form-group">
+                <label for="usr-name">USER_NAME_STRING</label>
+                <input type="text" id="usr-name" name="name" class="form-input" placeholder="[INSERT_NAME_INPUT_PLACEHOLDER]" required>
+              </div>
+
+              <div class="form-group">
+                <label for="usr-email">CONTACT_EMAIL_ADDRESS</label>
+                <input type="email" id="usr-email" name="email" class="form-input" placeholder="[INSERT_EMAIL_INPUT_PLACEHOLDER]" required>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="usr-subject">COMMUNICATION_SUBJECT</label>
+                <input type="text" id="usr-subject" name="subject" class="form-input" placeholder="[INSERT_SUBJECT_INPUT_PLACEHOLDER]" required>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="usr-message">MESSAGE_BODY_BUFFER</label>
+                <textarea id="usr-message" name="message" class="form-input" placeholder="[INSERT_MESSAGE_INPUT_PLACEHOLDER]" required></textarea>
+              </div>
+
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">
+              <i data-lucide="send"></i>
+              <span>SUBMIT DATASTREAM</span>
+            </button>
+          </form>
+          <!-- =========================== END ========================== -->
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive popup terminal showing diagnostics validation on post submit -->
+  <div class="terminal-overlay" id="logger-modal">
+    <div class="terminal-overlay-box">
+      <div class="terminal-hdr">
+        <div class="terminal-hdr-title">DATALINK PROCESSING INTERFACE</div>
+        <div class="terminal-circles">
+          <span class="term-circle term-red"></span>
+          <span class="term-circle term-yellow"></span>
+          <span class="term-circle term-green"></span>
+        </div>
+      </div>
+      <div class="terminal-body" id="logger-body">
+        <!-- Lines will inject chronologically by JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container footer-layout">
+      <div>
+        <span>DEPLOY_HASH: 0x82f42a9b3d</span>
+      </div>
+      
+      <!-- ========================================================== -->
+      <!-- USER EDITABLE SECTION: FOOTER DESCRIPTION                  -->
+      <!-- ========================== START ========================= -->
+      <div>
+        <span>© <span class="footer-tag">[INSERT_YOUR_NAME_OR_INITIALS]</span> • SYSTEMS ONLINE</span>
+      </div>
+      <!-- =========================== END ========================== -->
+
+    </div>
+  </footer>
+
+  <!-- ================================================================= -->
+  <!-- COMPONENT JAVASCRIPT & LOGIC INTERACTION MATRIX                   -->
+  <!-- =================================================================
+  <script>
+    // System Config & Dynamic Interactivity Initializer
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Initialize Icons immediately using CDN framework loaded
+      lucide.createIcons();
+
+      // ========================================================== -->
+      <!-- USER EDITABLE SECTION: HERO TITLE TYPEWRITER WORDS         -->
+      <!-- ========================== START ========================= -->
+      const words = [
+  
+      ];
+      // =========================== END ========================== -->
+
+      // Typewriter sequence logic loops
+      let wIdx = 0;
+      let charIdx = 0;
+      let isDeleting = false;
+      const targetSpan = document.getElementById('typewriter-placeholder');
+      
+      function runTypewriter() {
+        const currentWord = words[wIdx];
+        if (isDeleting) {
+          targetSpan.textContent = currentWord.substring(0, charIdx - 1);
+          charIdx--;
+        } else {
+          targetSpan.textContent = currentWord.substring(0, charIdx + 1);
+          charIdx++;
+        }
+
+        let speed = isDeleting ? 40 : 80;
+
+        if (!isDeleting && charIdx === currentWord.length) {
+          speed = 2000; // Pause at complete word
+          isDeleting = true;
+        } else if (isDeleting && charIdx === 0) {
+          isDeleting = false;
+          wIdx = (wIdx + 1) % words.length;
+          speed = 400; // Brief delay before typing next
+        }
+
+        setTimeout(runTypewriter, speed);
+      }
+      if (targetSpan) {
+        runTypewriter();
+      }
+
+      // 2. High performance ambient grid background on canvas element
+      const hCanvas = document.getElementById('hero-canvas');
+      if (hCanvas) {
+        const ctx = hCanvas.getContext('2d');
+        let width = hCanvas.width = window.innerWidth;
+        let height = hCanvas.height = window.innerHeight;
+
+        const points = [];
+        const maxPoints = Math.min(30, Math.floor(width / 40));
+
+        // Create random nodes
+        for (let i = 0; i < maxPoints; i++) {
+          points.push({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            vx: (Math.random() - 0.5) * 0.4,
+            vy: (Math.random() - 0.5) * 0.4,
+            r: Math.random() * 2 + 1
+          });
+        }
+
+        window.addEventListener('resize', () => {
+          if (hCanvas) {
+            width = hCanvas.width = window.innerWidth;
+            height = hCanvas.height = window.innerHeight;
+          }
+        });
+
+        function animateNodes() {
+          ctx.clearRect(0, 0, width, height);
+          ctx.fillStyle = 'rgba(0, 240, 255, 0.25)';
+          ctx.strokeStyle = 'rgba(189, 0, 255, 0.04)';
+
+          for (let i = 0; i < points.length; i++) {
+            const p = points[i];
+            p.x += p.vx;
+            p.y += p.vy;
+
+            if (p.x < 0 || p.x > width) p.vx *= -1;
+            if (p.y < 0 || p.y > height) p.vy *= -1;
+
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Connect lines
+            for (let j = i + 1; j < points.length; j++) {
+              const p2 = points[j];
+              const dist = Math.hypot(p.x - p2.x, p.y - p2.y);
+              if (dist < 150) {
+                ctx.beginPath();
+                ctx.moveTo(p.x, p.y);
+                ctx.lineTo(p2.x, p2.y);
+                ctx.stroke();
+              }
+            }
+          }
+          requestAnimationFrame(animateNodes);
+        }
+        animateNodes();
+      }
+
+      // 3. Floating interactive stats on sticky nav bar upon scrolling
+      const header = document.getElementById('site-header');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 30) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+      });
+
+      // Mobile Menu Trigger Button handler
+      const mobToggle = document.getElementById('mobile-toggle');
+      const navMenu = document.getElementById('navigation-menu-links');
+      if (mobToggle && navMenu) {
+        mobToggle.addEventListener('click', () => {
+          navMenu.classList.toggle('mobile-active');
+          const isMenuOpen = navMenu.classList.contains('mobile-active');
+          mobToggle.innerHTML = isMenuOpen ? '<i data-lucide="x"></i>' : '<i data-lucide="menu"></i>';
+          lucide.createIcons();
+        });
+      }
+
+      // Remove mobile menu links when clicked
+      document.querySelectorAll('.nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+          if (navMenu) {
+            navMenu.classList.remove('mobile-active');
+            if (mobToggle) {
+              mobToggle.innerHTML = '<i data-lucide="menu"></i>';
+              lucide.createIcons();
+            }
+          }
+        });
+      });
+
+      // 4. Section Highlighting active markers on scrolling
+      const sections = document.querySelectorAll('section');
+      const navLinks = document.querySelectorAll('.nav-link');
+      
+      const observerCallback = (entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const sid = entry.target.id;
+            navLinks.forEach(link => {
+              if (link.getAttribute('href') === `#${sid}`) {
+                link.classList.add('active');
+              } else {
+                link.classList.remove('active');
+              }
+            });
+          }
+        });
+      };
+
+      const observer = new IntersectionObserver(observerCallback, {
+        root: null,
+        threshold: 0.35
+      });
+
+      sections.forEach(sec => observer.observe(sec));
+
+      // 5. Skills Progress bars load triggers upon viewport visibility
+      const skillsSection = document.getElementById('skills');
+      const fillItems = document.querySelectorAll('.progress-fill');
+      
+      const skillObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            fillItems.forEach(fill => {
+              const pcVal = fill.getAttribute('data-percent');
+              // Check if percent is configured before printing
+              if (pcVal && !pcVal.includes('INSERT')) {
+                fill.style.width = pcVal + '%';
+              } else {
+                fill.style.width = '75%'; // Default clean representation for template empty
+              }
+            });
+            skillObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15 });
+
+      if (skillsSection) {
+        skillObserver.observe(skillsSection);
+      }
+
+      // 6. Project Filter sorting layout logic
+      const fButtons = document.querySelectorAll('.filter-btn');
+      const pItems = document.querySelectorAll('.filter-item');
+
+      fButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          fButtons.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+
+          const queryClass = btn.getAttribute('data-filter');
+          
+          pItems.forEach(item => {
+            if (queryClass === 'all' || item.getAttribute('data-category') === queryClass) {
+              item.style.display = 'flex';
+              setTimeout(() => { item.style.opacity = '1'; item.style.transform = 'scale(1)'; }, 30);
+            } else {
+              item.style.opacity = '0';
+              item.style.transform = 'scale(0.95)';
+              setTimeout(() => { item.style.display = 'none'; }, 250);
+            }
+          });
+        });
+      });
+
+      // 7. Interactive Terminal Form Submitter (Hijacks form and simulates a terminal telemetry transaction)
+      const contactForm = document.getElementById('cyber-contact');
+      const modal = document.getElementById('logger-modal');
+      const modalBody = document.getElementById('logger-body');
+
+      if (contactForm && modal && modalBody) {
+        contactForm.addEventListener('submit', (e) => {
+          // Check if form is configured. If action includes "INSERT", we hijack and demonstrate diagnostics
+          const activeAction = contactForm.getAttribute('action');
+          
+          if (!activeAction || activeAction.includes('INSERT')) {
+            e.preventDefault(); // Stop normal post reload
+
+            // Fetch input strings safely
+            const nameS = document.getElementById('usr-name').value;
+            const emailS = document.getElementById('usr-email').value;
+            const subS = document.getElementById('usr-subject').value;
+            const msgS = document.getElementById('usr-message').value;
+
+            // Activate dialog portal
+            modal.classList.add('active');
+            modalBody.innerHTML = '';
+
+            const statusLines = [
+              { txt: '>> INITIALIZING DATALINK PROTOCOL (V4)...', cls: 'purple' },
+              { txt: '>> TESTING TARGET CONNECTION NODE...', cls: 'cyan' },
+              { txt: `>> pinging: ${activeAction || 'LOCAL_LOOPBACK'}`, cls: 'cyan' },
+              { txt: '>> STATUS: TARGET PATH IS IN TEMPLATE MODE. REDIRECTING ENVELOPE...', cls: 'purple' },
+              { txt: '>> PARSING MESSAGE PACKET TELEMETRY...', cls: '' },
+              { txt: '----------------------------------------', cls: '' },
+              { txt: `>> [USER_NAME]: ${nameS}`, cls: 'green' },
+              { txt: `>> [SENDER_EMAIL]: ${emailS}`, cls: 'green' },
+              { txt: `>> [SUBJECT_HEADER]: ${subS}`, cls: 'green' },
+              { txt: `>> [MESSAGE_BUFFER]: ${msgS.substring(0, 60)}...`, cls: '' },
+              { txt: '----------------------------------------', cls: '' },
+              { txt: '>> DIAGNOSTICS: SYNTAX_VALID_OK', cls: 'green' },
+              { txt: '>> DIAGNOSTICS: PACKETS_ENCRYPTED_OK', cls: 'green' },
+              { txt: '>> SIMULATING SUCCESSFUL CLIENT TRANSACT...', cls: 'purple' },
+              { txt: '>> DETAILED TELEMETRY STORED IN LOCAL_MEM.', cls: 'cyan' },
+              { txt: '>> SUCCESS: Message successfully registered inside system mock frame!', cls: 'green' }
+            ];
+
+            let rowIdx = 0;
+            function printDiagnosticsRow() {
+              if (rowIdx < statusLines.length) {
+                const lineInfo = statusLines[rowIdx];
+                const p = document.createElement('div');
+                p.className = `terminal-cli-line ${lineInfo.cls}`;
+                p.textContent = lineInfo.txt;
+                modalBody.appendChild(p);
+                modalBody.scrollTop = modalBody.scrollHeight;
+                
+                // Add terminal line logs on sidebar contacts directly too
+                const sidebarLogs = document.querySelector('.system-terminal-logs');
+                if (sidebarLogs) {
+                  const sLine = document.createElement('div');
+                  sLine.className = `terminal-line ${lineInfo.cls}`;
+                  sLine.textContent = `[SYS] ${lineInfo.txt}`;
+                  sidebarLogs.appendChild(sLine);
+                  sidebarLogs.scrollTop = sidebarLogs.scrollHeight;
+                }
+
+                rowIdx++;
+                setTimeout(printDiagnosticsRow, 250);
+              } else {
+                // Done printing, draw fine dismiss control
+                const b = document.createElement('button');
+                b.className = 'terminal-ok-btn';
+                b.textContent = 'DISMISS SYSTEM PANEL';
+                b.addEventListener('click', () => {
+                  modal.classList.remove('active');
+                  contactForm.reset();
+                });
+                modalBody.appendChild(b);
+                modalBody.scrollTop = modalBody.scrollHeight;
+              }
+            }
+            printDiagnosticsRow();
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
